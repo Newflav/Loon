@@ -12,6 +12,7 @@ IP-CIDR6, fe80::/10, no-resolve
 DOMAIN-SUFFIX, apple.com
 DOMAIN-SUFFIX, icloud.com
 DOMAIN-SUFFIX, mzstatic.com
+DOMAIN-SUFFIX, cdn-apple.com
 IP-CIDR, 17.249.0.0/16, no-resolve
 IP-CIDR, 17.252.0.0/16, no-resolve
 IP-CIDR, 17.57.144.0/22, no-resolve
